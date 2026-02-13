@@ -1,0 +1,4 @@
+project_id = "mwsthkibragxjcvbjiky"
+
+[functions.zoom-signature]
+verify_jwt = false
